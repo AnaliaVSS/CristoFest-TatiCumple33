@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Tati cumple 33, la edad de Cristo. Viernes 18 de diciembre, de 21:00 a 02:00.">
+<meta property="og:title" content="Invitación a la Cristo Fest - Tati cumple 33">
+<meta property="og:description" content="Viernes 18 de diciembre, de 21:00 a 02:00. ¿Te lo vas a perder?">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://analiavss.github.io/CristoFest-TatiCumple33/">
+<meta property="og:image" content="https://analiavss.github.io/CristoFest-TatiCumple33/selfie.jpg">
+<meta property="og:image:width" content="720">
+<meta property="og:image:height" content="1080">
+<title>Invitación a la Cristo Fest - Tati cumple 33</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Caveat:wght@600&display=swap">
+<style>
+:root{
+  color-scheme: light;
+  --gold:#e8b04a; --deepgold:#a0701c; --candle:#ffdc8f;
+  --wine:#7d2342; --ink:#3a2414; --muted:#7a5a3e;
+  --display:"Cinzel Decorative", "Trajan Pro", Georgia, serif;
+  --body:"Cormorant Garamond", Garamond, Georgia, serif;
+  --hand:"Caveat", "Comic Sans MS", cursive;
+}
+html,body{height:100%}
+body{background:linear-gradient(180deg, #fffaf3 0%, #fdeedd 22%, #fbe1dc 45%, #f3dbe8 70%, #e6def4 100%) fixed, #fbe1dc;
+  color:var(--ink); font-family:var(--body); font-size:19px; line-height:1.45; overflow-x:hidden}
+*{box-sizing:border-box}
+a{color:inherit}
+.wrap{max-width:480px; margin:0 auto; padding-inline:18px; padding-block:28px 60px; display:flex; flex-direction:column; gap:40px}
+
+/* ---------- Puertas ---------- */
+.gate{position:fixed; inset:0; z-index:10; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:22px;
+  padding:calc(env(safe-area-inset-top,0px) + 20px) 16px calc(env(safe-area-inset-bottom,0px) + 20px);
+  background:radial-gradient(90% 60% at 50% 45%, #7a1d42 0%, #4a0f28 55%, #22061a 100%); transition:opacity .9s ease .9s}
+.gate.gone{opacity:0; pointer-events:none}
+.gate .eyebrow{font-family:var(--display); color:var(--candle); letter-spacing:.12em; font-size:14px; text-align:center}
+.portal{position:relative; width:min(90vw,46vh,440px); height:auto; aspect-ratio:2/3; perspective:1100px; cursor:pointer;
+  border:4px solid var(--gold); border-radius:10px; box-shadow:0 0 0 2px #b8862c, 0 0 70px rgba(255,200,90,.45); overflow:hidden; background:#fff6d8}
+.portal .light{position:absolute; inset:0; background:radial-gradient(circle at 50% 55%, #fff 0%, #ffe9a8 35%, #e8b04a 80%)}
+.portal .light span{position:absolute; inset:0; display:grid; place-items:center; font-family:var(--display); font-size:110px; color:#fff; text-shadow:0 0 30px #e8b04a; animation:age 2.4s ease-in-out infinite}
+.door{position:absolute; top:0; bottom:0; width:50%; display:flex; flex-direction:column; align-items:center; justify-content:flex-start; padding-top:34%; gap:8px;
+  background:url(puertas.jpg) no-repeat; background-size:200% 100%;
+  transition:transform 1.6s cubic-bezier(.6,.05,.3,1); backface-visibility:hidden}
+.door.l{background-position:left top} .door.r{background-position:right top}
+.door.l{left:0; transform-origin:left center}
+.door.r{right:0; transform-origin:right center}
+.open .door.l{transform:rotateY(-105deg)}
+.open .door.r{transform:rotateY(105deg)}
+.tap{font-family:var(--hand); font-size:30px; color:var(--candle); animation:pulse 1.6s ease-in-out infinite; background:none; border:0; cursor:pointer}
+@keyframes pulse{50%{opacity:.45; transform:scale(.97)}}
+
+/* ---------- Contenido ---------- */
+.hero{display:flex; flex-direction:column; align-items:center; text-align:center; gap:10px}
+.gate .brand{animation:title 2.6s ease-in-out infinite, shine 3s linear infinite; background-size:100% 300%!important; font-family:var(--display); font-weight:900; font-size:clamp(40px,12vw,54px); line-height:.95; text-align:center; letter-spacing:.04em;
+  background:linear-gradient(180deg,#fff4cf,#f3c766 17%,#d49a2e 33%,#fff4cf 50%,#f3c766 67%,#d49a2e 83%,#fff4cf); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 0 16px rgba(255,200,90,.45))}
+.gate{gap:12px}
+.hero .sub{font-family:var(--display); font-size:clamp(28px,8vw,34px); font-weight:700; color:var(--ink); letter-spacing:.06em; margin-top:8px}
+.hero .kicker{font-family:var(--display); color:var(--deepgold); letter-spacing:.12em; font-size:clamp(17px,5vw,20px); font-weight:700}
+.hero h1{display:inline-block; animation:title 2.6s ease-in-out infinite, shine 3s linear infinite; background-size:100% 300%!important; font-family:var(--display); font-weight:900; font-size:clamp(40px,12vw,58px); line-height:1.02; margin:0; text-wrap:balance;
+  background:linear-gradient(180deg,#8a3a12,#c4861f 17%,#7d2342 33%,#8a3a12 50%,#c4861f 67%,#7d2342 83%,#8a3a12); -webkit-background-clip:text; background-clip:text; color:transparent}
+.hero .age{animation:age 2.4s ease-in-out infinite; display:inline-block; font-family:var(--display); font-size:130px; line-height:.9; color:#c88d24; text-shadow:0 0 30px #fff, 0 0 60px rgba(255,220,143,.9)}
+.hero p{margin:0; font-size:clamp(25px,7vw,29px); line-height:1.25; font-style:italic; font-weight:700; color:var(--ink); max-width:24ch}
+.photo{position:relative; margin:28px 0 0; width:100%}
+.media{display:block; width:100%; aspect-ratio:4/5; height:auto; object-fit:cover; border-radius:18px; border:4px solid var(--gold); box-shadow:0 14px 34px rgba(150,100,120,.25); background:#f3e3d6}
+.photo img{object-position:50% 35%}
+.photo .halo{position:absolute; left:62%; top:-14px; width:90px; height:26px; border:4px solid #f0b940; border-radius:50%; transform:translateX(-50%) rotate(-6deg); box-shadow:0 0 14px #ffd46b; animation:float 3s ease-in-out infinite}
+.photo .halo.t{left:28%; transform:translateX(-50%) rotate(5deg); animation-delay:-1.5s}
+@keyframes shine{0%{background-position:0 0}100%{background-position:0 -300%}}
+@keyframes title{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.07) rotate(-1.5deg)}}
+@keyframes age{0%,100%{transform:translateY(0) rotate(-4deg) scale(1)}25%{transform:translateY(-10px) rotate(3deg) scale(1.08)}50%{transform:translateY(0) rotate(-2deg) scale(1)}75%{transform:translateY(-5px) rotate(4deg) scale(1.05)}}
+@keyframes float{50%{translate:0 -6px}}
+
+.card{background:#fffaf0; color:#2a1a10; border-radius:8px; padding:26px 22px; text-align:center;
+  box-shadow:0 0 0 2px var(--gold), 0 18px 40px rgba(122,80,20,.2); display:flex; flex-direction:column; gap:16px}
+.card .lbl{font-family:var(--display); font-weight:900; font-size:clamp(24px,7vw,30px); letter-spacing:.08em; color:var(--wine)}
+.date{display:flex; align-items:center; justify-content:center; gap:14px}
+.date .day{font-family:var(--display); font-weight:900; font-size:clamp(96px,28vw,120px); line-height:1; color:var(--wine)}
+.date .side{text-align:right; font-weight:700; font-size:clamp(30px,9vw,36px); line-height:1.05}
+.month{margin-top:-10px; font-weight:700; font-style:italic; font-size:clamp(28px,8.5vw,34px); line-height:1}
+.hours{font-family:var(--display); font-weight:700; font-size:clamp(30px,9vw,36px); font-variant-numeric:tabular-nums}
+.hours em{font-family:var(--body); font-size:17px; display:block}
+.count{font-size:17px; font-style:italic; color:#5b4232}
+.btns{display:flex; flex-direction:column; gap:10px}
+.btn{display:flex; align-items:center; justify-content:center; gap:10px; min-height:52px; padding:10px 18px; border-radius:40px; border:0;
+  font-family:var(--display); font-size:14px; letter-spacing:.06em; text-decoration:none; cursor:pointer; font-weight:700}
+.btn.gold{background:linear-gradient(180deg,#f3c766,#d49a2e); color:#2a1a10; box-shadow:0 4px 0 #8a5d14}
+.btn.wine{background:#a8486a; color:#fff6ea; box-shadow:0 4px 0 #6e2a44}
+.btn.ghost{background:transparent; color:var(--wine); border:2px solid var(--wine)}
+.btn:active{transform:translateY(2px)}
+.btn:focus-visible,.tap:focus-visible,.portal:focus-visible{outline:3px solid var(--wine); outline-offset:3px}
+.btn svg{width:18px; height:18px; flex:none}
+
+.dance{display:block}
+.dance video{object-position:50% 30%}
+.talk{position:relative; border-radius:18px; overflow:hidden; box-shadow:0 14px 34px rgba(150,100,120,.25)}
+.talk::before{content:""; position:absolute; inset:0; background:url(jesus-habla.jpg) center/cover; filter:blur(22px) brightness(1.05) saturate(.9); transform:scale(1.15)}
+.talk video{position:relative; object-fit:contain; background:transparent; box-shadow:none}
+.talk-btn{position:absolute; left:0; right:0; margin-inline:auto; width:max-content; max-width:calc(100% - 24px); bottom:22px; display:flex; align-items:center; gap:10px; white-space:nowrap;
+  padding:14px 22px; border-radius:40px; border:2px solid var(--gold); background:rgba(125,35,66,.92); color:#fff3dc; font-family:var(--display); font-weight:700; font-size:15px; letter-spacing:.04em; cursor:pointer; box-shadow:0 8px 24px rgba(0,0,0,.4); animation:pulse 1.6s ease-in-out infinite}
+.talk-btn svg{width:22px; height:22px}
+.talk-btn[hidden]{display:none}
+.supper{display:flex; flex-direction:column; gap:14px; text-align:center}
+.supper .small{font-family:var(--display); color:var(--deepgold); letter-spacing:.14em; font-size:12px}
+.scene img{object-position:50% 62%}
+.supper h2{font-family:var(--display); font-weight:900; font-size:clamp(34px,10vw,46px); margin:6px 0 0; line-height:1.05; color:var(--wine); text-wrap:balance}
+.supper p{margin:0; color:var(--ink); font-size:clamp(26px,7.5vw,30px); font-weight:700; font-style:italic; line-height:1.2; text-wrap:balance}
+.rsvp{display:flex; flex-direction:column; gap:12px; margin-top:6px}
+.btn.wine{padding-block:14px; min-height:72px}
+.btn .cta{display:flex; flex-direction:column; align-items:flex-start; gap:4px; text-align:left; font-size:clamp(16px,4.8vw,19px); line-height:1.1}
+.btn .cta small{font-family:var(--body); font-style:italic; font-weight:700; font-size:clamp(17px,5vw,20px); letter-spacing:0; color:var(--candle)}
+.btn.wine svg{width:26px; height:26px}
+
+.music{position:fixed; right:14px; bottom:calc(env(safe-area-inset-bottom,0px) + 14px); z-index:5; width:54px; height:54px; border-radius:50%;
+  border:2px solid var(--gold); background:#fffaf0; color:var(--deepgold); display:grid; place-items:center; cursor:pointer; box-shadow:0 6px 18px rgba(122,80,20,.3)}
+.music svg{width:24px; height:24px}
+.music.on{animation:spin 6s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+footer{display:flex; flex-direction:column; align-items:center; gap:4px; text-align:center; padding-block:10px 40px}
+footer .l1{font-family:var(--display); font-weight:700; font-size:clamp(26px,8vw,32px); color:var(--wine)}
+footer .l2{display:inline-block; font-family:var(--display); font-weight:900; font-size:clamp(52px,16vw,68px); line-height:1; color:#fff; text-shadow:0 0 18px #ffd46b, 0 3px 0 var(--wine); animation:age 2.4s ease-in-out infinite}
+
+@media (prefers-reduced-motion: reduce){
+  *{animation:none!important} .door{transition-duration:.01s} .gate{transition:opacity .3s}
+}
+html,body{margin:0}
+img{max-width:100%}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<!-- Puertas -->
+<div class="gate" id="gate">
+  <div class="brand">CRISTO<br>FEST</div>
+  <div class="eyebrow">TATIANA Y JESÚS TE ABREN LAS PUERTAS</div>
+  <div class="portal" id="portal" role="button" tabindex="0" aria-label="Abrir las puertas">
+    <div class="light"><span>33</span></div>
+    <div class="door l"></div>
+    <div class="door r"></div>
+  </div>
+  <button class="tap" id="tap">tocá las puertas ✦</button>
+</div>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="kicker">ESTÁS INVITADO/A A LA</div>
+    <h1>Cristo Fest</h1>
+    <div class="sub">Tatiana cumple</div>
+    <div class="age">33</div>
+    <p>La edad de Cristo. Y esto se festeja como corresponde.</p>
+    <figure class="photo">
+      <span class="halo t"></span><span class="halo"></span>
+      <img class="media" src="selfie.jpg" alt="Tatiana y Jesús sacándose una selfie">
+    </figure>
+  </section>
+
+  <section class="card" aria-label="Datos del cumpleaños">
+    <div class="lbl">EL GRAN DÍA</div>
+    <div class="date">
+      <div class="side">Viernes</div>
+      <div class="day">18</div>
+    </div>
+    <div class="month">de diciembre</div>
+    <div class="hours">21:00 → 02:00</div>
+    <div class="btns">
+      <a class="btn gold" href="https://maps.app.goo.gl/Ux146bww4qXYrz1D6?g_st=iw" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+        Cómo llegar</a>
+    </div>
+  </section>
+
+  <section class="supper">
+    <div class="scene"><img class="media" src="cena.jpg" alt="La última cena: Tati y Jesús con los apóstoles, pizza, cerveza y mate"></div>
+    <h2>¿Te lo vas a perder?</h2>
+    <p>En la mesa hay lugar para vos.</p>
+  </section>
+
+  <section class="dance" aria-label="Tati bailando">
+    <video class="media" id="baile" data-src="baile" poster="baile.jpg" autoplay muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture></video>
+  </section>
+  <section class="rsvp-sec" aria-label="Confirmar asistencia">
+    <div class="rsvp">
+      <a class="btn wine" target="_blank" rel="noopener"
+         href="https://wa.me/59898699209?text=%C2%A1Tati!%20Confirmo%20que%20voy%20a%20la%20Cristo%20Fest%20el%2018%20de%20diciembre%20%F0%9F%99%8C">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+        <span class="cta">Confirmá tu asistencia<small>hasta el 15 de diciembre</small></span></a>
+    </div>
+  </section>
+  <section class="talk" id="talk" aria-label="Jesús tiene algo para decirte">
+    <video class="media" id="jvid" data-src="jesus-habla" poster="jesus-habla.jpg" playsinline webkit-playsinline preload="none" disablepictureinpicture></video>
+    <button class="talk-btn" id="talkBtn" type="button">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3Zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4Zm-2.5-9v2.1a7 7 0 0 1 0 13.8V21a9 9 0 0 0 0-18Z"/></svg>
+      <span id="talkTxt">Tocá para escuchar a Jesús</span></button>
+  </section>
+  <footer><span class="l1">Te esperamos</span><span class="l2">¡Amén!</span></footer>
+</main>
+
+<button class="music" id="music" aria-label="Poner o pausar la canción">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 18V5l12-2v13" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+</button>
+<audio id="song" src="cancion.mp3" loop preload="auto"></audio>
+
+<script>
+(function(){
+  // ---- cuenta regresiva ----
+
+  // ---- música ----
+  const song=document.getElementById('song'), mb=document.getElementById('music');
+  let songOk=true;
+  song.addEventListener('error',()=>{songOk=false});
+  function setMusic(on){mb.classList.toggle('on',on)}
+  function playSong(){ if(!songOk) return chime(); song.play().then(()=>setMusic(true)).catch(()=>chime()); }
+  mb.addEventListener('click',()=>{ if(!song.paused){song.pause();setMusic(false)} else playSong(); });
+
+  // coro celestial corto (si no hay canción cargada)
+  function chime(){
+    try{
+      const A=new (window.AudioContext||window.webkitAudioContext)(), now=A.currentTime;
+      [261.6,329.6,392,523.3].forEach((f,i)=>{
+        const o=A.createOscillator(), g=A.createGain(); o.type='sine'; o.frequency.value=f;
+        g.gain.setValueAtTime(0,now); g.gain.linearRampToValueAtTime(.12,now+.4+i*.05); g.gain.exponentialRampToValueAtTime(.001,now+3.2);
+        o.connect(g).connect(A.destination); o.start(now); o.stop(now+3.3);
+      });
+    }catch(e){}
+  }
+
+  // ---- carga de videos: se bajan enteros y se reproducen desde memoria (más compatible en celulares) ----
+  function pickExt(v){ return (v.canPlayType('video/mp4; codecs="avc1.42E01F, mp4a.40.2"')||v.canPlayType('video/mp4')) ? 'mp4' : 'webm'; }
+  function loadVideo(v){
+    const url=v.dataset.src+'.'+pickExt(v);
+    return fetch(url).then(r=>{ if(!r.ok) throw 0; return r.blob(); })
+      .then(b=>{ v.src=URL.createObjectURL(b); v.load(); return true; })
+      .catch(()=>{ v.src=url; v.load(); return true; });
+  }
+
+  // ---- video de Tati bailando ----
+  const baile=document.getElementById('baile');
+  function playDance(){ if(!baile) return; baile.muted=true; baile.defaultMuted=true; const p=baile.play(); if(p&&p.catch) p.catch(()=>{}); }
+  if(baile){
+    baile.muted=true;
+    loadVideo(baile).then(playDance);
+    if('IntersectionObserver' in window){ new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting) playDance(); }),{threshold:.2}).observe(baile); }
+    baile.addEventListener('click',playDance);
+    ['touchstart','click','scroll'].forEach(ev=>window.addEventListener(ev,()=>{ if(baile.paused) playDance(); },{passive:true}));
+  }
+
+  // ---- Jesús habla (solo al tocar) ----
+  const talk=document.getElementById('talk'), jvid=document.getElementById('jvid'), tbtn=document.getElementById('talkBtn'), ttxt=document.getElementById('talkTxt');
+  let songWasOn=false, waitT=null, jReady=false;
+  if(jvid){ loadVideo(jvid).then(()=>{ jReady=true; if(ttxt.textContent==='Cargando…') showBtn('Tocá para escuchar a Jesús'); }); }
+  function resume(){ if(songWasOn){ songWasOn=false; playSong(); } }
+  function showBtn(t){ ttxt.textContent=t; tbtn.hidden=false; }
+  function speak(){
+    if(!jReady){ ttxt.textContent='Cargando…'; return; }
+    songWasOn = songWasOn || !song.paused; if(!song.paused){ song.pause(); setMusic(false); }
+    jvid.muted=false; jvid.volume=1;
+    ttxt.textContent='Cargando…';
+    try{ if(jvid.readyState>0) jvid.currentTime=0; }catch(e){}
+    const p=jvid.play();
+    clearTimeout(waitT);
+    waitT=setTimeout(()=>{ if(jvid.paused){ jvid.controls=true; showBtn('Tocá ▶ en el video'); } },6000);
+    if(p&&p.catch) p.catch(()=>{ jvid.controls=true; showBtn('Tocá ▶ en el video'); });
+  }
+  if(talk && jvid){
+    jvid.addEventListener('playing',()=>{ clearTimeout(waitT); tbtn.hidden=true; if(!jvid.muted && !song.paused){ songWasOn=true; song.pause(); setMusic(false); } });
+    jvid.addEventListener('play',()=>{ if(!song.paused){ songWasOn=true; song.pause(); setMusic(false); } });
+    jvid.addEventListener('ended',()=>{ showBtn('Escuchar otra vez'); resume(); });
+    jvid.addEventListener('error',()=>{ jvid.controls=true; showBtn('Tocá ▶ en el video'); },true);
+    tbtn.addEventListener('click',e=>{ e.stopPropagation(); speak(); });
+    jvid.addEventListener('click',()=>{ if(jvid.paused && !jvid.controls) speak(); });
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(es=>es.forEach(e=>{ if(!e.isIntersecting && !jvid.paused){ jvid.pause(); showBtn('Tocá para escuchar a Jesús'); resume(); } }),{threshold:0}).observe(talk);
+    }
+  }
+
+  // ---- abrir puertas ----
+  const gate=document.getElementById('gate'), portal=document.getElementById('portal');
+  let opened=false;
+  function open(){
+    if(opened) return; opened=true;
+    portal.classList.add('open'); gate.classList.add('gone');
+    playSong();
+    playDance();
+    setTimeout(()=>{gate.hidden=true},2000);
+  }
+  portal.addEventListener('click',open);
+  document.getElementById('tap').addEventListener('click',open);
+  portal.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+})();
+</script>
+
+</body>
+</html>
